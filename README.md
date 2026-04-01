@@ -1,7 +1,7 @@
 
 # Hi, I'm Coach G.
 
-I am a [role] interested in [topics]. I enjoy building [type of projects].
+I am a teacher interested in teaching students about Computer Science and Programming.
 
 ## What I'm Working On
 - Building: [project name + one line]
